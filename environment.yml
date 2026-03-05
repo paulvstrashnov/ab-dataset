@@ -1,0 +1,15 @@
+name: ab_dataset
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - biopython
+  - numpy
+  - pandas
+  - tqdm
+  - pytorch
+  - pytest
+  - pip
+  - pip:
+    - anarcii

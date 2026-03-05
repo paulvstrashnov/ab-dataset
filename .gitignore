@@ -1,0 +1,18 @@
+# Data — never commit
+data/
+
+# Dotfolders — IDE, tools, local config
+.claude/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
